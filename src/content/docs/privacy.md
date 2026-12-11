@@ -3,10 +3,6 @@ title: プライバシーポリシー
 description: ぶんぶんノートが扱う情報と、その使い方
 ---
 
-:::caution[公開前の下書きです]
-このページは AI が作成した下書きです。運営者が内容を確認し、`【要確認】` の項目を埋めるまで、正式な文書として扱わないでください。
-:::
-
 CreativeCaffeine（以下「運営者」）は、アプリ「ぶんぶんノート」（以下「本アプリ」）で扱う情報について、次のとおり定めます。
 
 ## 基本的な考え方
@@ -117,4 +113,4 @@ iOS では、トラッキングの許可を求める画面で許可した場合�
 - 運営者: CreativeCaffeine
 - 運営責任者の氏名と住所: 請求があれば、遅滞なく開示します。[お問い合わせ](/carapp-landing/contact/)のページからご連絡ください。
 - 連絡先: [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSew2I5bNHs7IQ5WHNV-A3EyQm20GwIWGgYr1AuKBJsXYNeChA/viewform)
-- 制定日: 【要確認: 制定日】
+- 制定日: 2026年12月12日
